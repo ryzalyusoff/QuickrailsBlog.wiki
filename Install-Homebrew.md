@@ -2,7 +2,9 @@
 
 2. Copy and paste the link where it says Install Homebrew:
 
-`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
 
 3. Run brew doctor and brew update command.
 

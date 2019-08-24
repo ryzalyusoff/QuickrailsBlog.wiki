@@ -11,8 +11,10 @@
 * Open up terminal and type nano .bash_profile
 * Copy and paste simply type the below words:
 
-`PS1="\u\w$ "`
-`alias = "ls -lahG"`
-`export PATH="/usr/local/bin:/usr/local/sbin:/usr/local/mysql/bin:$PATH"`
+```
+PS1="\u\w$ "
+alias = "ls -lahG"`
+export PATH="/usr/local/bin:/usr/local/sbin:/usr/local/mysql/bin:$PATH"
+```
 
 * CTRL + X, Y, then return to save.

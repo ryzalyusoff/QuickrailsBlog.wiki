@@ -1,6 +1,13 @@
-*  Login with Multiple Providers + Devise via Omniauth
-*  Create Facebook App for Omniauth
-*  Create Twitter App for Omniauth
-*  Create Linkedin App for Omniauth
-*  Create Github App for Omniauth
-*  Create Google App for Omniauth
+*  [Login with Multiple Providers + Devise via Omniauth](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Login-with-Multiple-Providers---Devise-via-Omniauth)
+*  [Create Facebook App for Omniauth](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Create-Facebook-App-for-Omniauth)
+*  [Create Twitter App for Omniauth](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Create-Twitter-App-for-Omniauth)
+*  [Create Linkedin App for Omniauth](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Create-Linkedin-App-for-Omniauth)
+*  [Create Github App for Omniauth](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Create-Github-App-for-Omniauth)
+*  [Create Google App for Omniauth](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Create-Google-App-for-Omniauth)
+* [Allow users to edit account without providing a password (DEVISE)](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Allow-users-to-edit-account-without-providing-a-password-(DEVISE))
+* [Send Confirmation Email](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Send-Confirmation-Email)
+* [Allow Unconfirmed User to Sign-in (Devise)](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Allow-Unconfirmed-User-to-Sign-in-(Devise))
+* [Resend Confirmation Email Form (Devise)](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Resend-Confirmation-Email-Form-(Devise))
+* [Get user profile large picture from Facebook with Omniauth in devise 2.0](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Get-user-profile-large-picture-from-Facebook-with-Omniauth-in-devise-2.0)
+* [Simplest Ajax login and signup with better error handling (Rails & Devise)](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Simplest-Ajax-login-and-signup-with-better-error-handling-(Rails-&-Devise))
+* [Devise sign in/sign up in popup](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Devise-sign-in-sign-up-in-popup)

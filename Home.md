@@ -1,5 +1,5 @@
 Welcome to the QuickrailsBlog wiki!
 
-* menu1
+* [Setup & Installation](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Setup-&-Installation)
 * menu2
 * menu3

@@ -3,8 +3,10 @@
 3. Choose Website
 ![](https://i.imgur.com/9JRSiNW.png)
 4. Write your app name > Choose category > Create App ID
+![](https://i.imgur.com/aUitIXj.png)
 
 5. Add your site url. Since we are testing the app from our local machine, we enter it as http://localhost:3000/ :
+![](https://i.imgur.com/nNiPaV1.png)
 
 6. At the top of the cover page, just click “Skip Quick Start”
 

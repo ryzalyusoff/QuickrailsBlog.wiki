@@ -1,14 +1,14 @@
-1. Configure Terminal
+1. [Configure Terminal](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Configure-Terminal-on-Mac)
 
-1. Install XCODE
+2. [Install XCODE](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Install-XCODE)
 
-1. Install Homebrew
+3. [Install Homebrew](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Install-Homebrew)
 
-1. Install Ruby
+4. [Install Ruby](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Install-Ruby)
 
-1. Install / Update rubygems
+5. [Install / Update rubygems](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Install---Update-rubygems)
 
-1. Install Rails
+6. [Install Rails](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Install-Rails)
 
-1. Install Mysql
+7. [Install Mysql](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Install-Mysql)
 

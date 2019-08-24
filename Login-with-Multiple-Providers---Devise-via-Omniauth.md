@@ -3,11 +3,11 @@ Setting up authentication with multiple providers (Facebook, Twitter, Linkedin, 
 ## 1. Creating a New App for Each Providers
 In order for us to implement authentication via social media apps like Facebook, Twitter, Linkedin, Github and Google+, we need to create the new app for each of them. We need to create this so that we could have the authentication tokens that will then be used to connect our app to those social media sites. Click the links below to see to create & configure the new app for each of them:
 
-* Create Facebook App for Omniauth
-* Create Twitter App for Omniauth
-* Create Linkedin App for Omniauth
-* Create Github App for Omniauth
-* Create Google App for Omniauth
+* [Create Facebook App for Omniauth](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Create-Facebook-App-for-Omniauth)
+* [Create Twitter App for Omniauth](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Create-Twitter-App-for-Omniauth)
+* [Create Linkedin App for Omniauth](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Create-Linkedin-App-for-Omniauth)
+* [Create Github App for Omniauth](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Create-Github-App-for-Omniauth)
+* [Create Google App for Omniauth](https://github.com/ryzalyusoff/QuickrailsBlog/wiki/Create-Google-App-for-Omniauth)
 
 ## 2. Installing all the Omniauth gems
 Go to your gemfile, and put these:

@@ -44,6 +44,13 @@ Finally:
 rbenv global [your ruby version]
 ```
 
+If you want to set the ruby version just for the particular project only, use:
+
+```
+rbenv local [ruby version that you want]
+```
+
+
 
 
 

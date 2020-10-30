@@ -29,7 +29,15 @@ export PATH="/usr/local/bin:/usr/local/sbin:/usr/local/mysql/bin:$PATH"
 * Copy and paste simply type the below words:
 
 ```
-PS1="%n$ "
+PS1="%~$ "
 ```
+
+or
+
+```
+PS1="%n$ "
+``` 
+
+for more refer: [https://superuser.com/questions/1108413/zsh-prompt-with-current-working-directory](https://superuser.com/questions/1108413/zsh-prompt-with-current-working-directory)
 
 * Esc then wq! to save

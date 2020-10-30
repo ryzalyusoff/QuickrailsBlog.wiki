@@ -29,7 +29,7 @@ export PATH="/usr/local/bin:/usr/local/sbin:/usr/local/mysql/bin:$PATH"
 * Copy and paste simply type the below words:
 
 ```
-PS1="ryzal$ "
+PS1="%n$ "
 ```
 
 * Esc then wq! to save

@@ -8,6 +8,7 @@
 
 ## 2: Edit path for easier navigation
 
+### Mac OS before Catalina
 * Open up terminal and type nano .bash_profile
 * Copy and paste simply type the below words:
 
@@ -16,5 +17,14 @@ PS1="\u\w$ "
 alias = "ls -lahG"`
 export PATH="/usr/local/bin:/usr/local/sbin:/usr/local/mysql/bin:$PATH"
 ```
-
 * CTRL + X, Y, then return to save.
+
+### Mac OS after Catalina
+* Open up terminal and type vim ~/.zshrc
+* Copy and paste simply type the below words:
+
+```
+PS1="ryzal$ "
+```
+
+* Esc then wq! to save

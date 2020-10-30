@@ -20,6 +20,11 @@ export PATH="/usr/local/bin:/usr/local/sbin:/usr/local/mysql/bin:$PATH"
 * CTRL + X, Y, then return to save.
 
 ### Mac OS after Catalina
+* Open terminal > Terminal menu > Preferences
+* Select Homebrew profile
+* Set the "Shells open with: " to "/bin/zsh"
+![](https://i.imgur.com/d5NfK46.png)
+
 * Open up terminal and type vim ~/.zshrc
 * Copy and paste simply type the below words:
 

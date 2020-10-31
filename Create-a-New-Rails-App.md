@@ -16,9 +16,10 @@ CREATE DATABASE quickrails_development;
 ```
 * Create a new Mysql user & grant permission to the database
 ```
-GRANT ALL PRIVILEGES ON quickrails_development.*
-TO 'quickrails'@'localhost'
-IDENTIFIED BY 'password'
+CREATE USER 'quickrails'@'localhost' IDENTIFIED BY 'password';
+```
+```
+GRANT ALL ON quickrails_development.* TO 'quickrails'@'localhost';
 ```
 * Check whether the permission was correctly granted
 ```
